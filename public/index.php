@@ -1,5 +1,7 @@
 <?php
 
+use App\Middleware\AuthMiddleware;
+
 define('BASE_PATH', dirname(__DIR__));
 
 require BASE_PATH . '/vendor/autoload.php';
@@ -36,6 +38,12 @@ if ($route === null) {
     exit('404 - Page Not Found');
 }
 
+// بررسی احراز هویت
+if (($route[2] ?? false) && !AuthMiddleware::handle()) {
+    redirect('/login');
+}
+
+// اجرای Controller
 [$controller, $action] = $route;
 
 $instance = new $controller();

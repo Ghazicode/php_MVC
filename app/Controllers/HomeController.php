@@ -8,6 +8,6 @@ class HomeController
 {
     public function index(): void
     {
-        redirect('/users', 'کاربر با موفقیت ایجاد شد.', 'success');
+        echo 'kos';
     }
 }
