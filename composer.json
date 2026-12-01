@@ -1,0 +1,16 @@
+{
+    "name": "php-project/app",
+    "description": "PHP MVC Project Structure",
+    "type": "project",
+    "require": {
+        "php": ">=8.2"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/"
+        },
+        "files": [
+            "app/Helpers/functions.php"
+        ]
+    }
+}
