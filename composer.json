@@ -1,9 +1,10 @@
 {
-    "name": "php-project/app",
+    "name": "Amir/php_mvc",
     "description": "PHP MVC Project Structure",
     "type": "project",
     "require": {
-        "php": ">=8.2"
+        "php": ">=8.2",
+        "vlucas/phpdotenv": "^5.8"
     },
     "autoload": {
         "psr-4": {
